@@ -98,6 +98,25 @@ def search_anime():
                     result += synopsis[:400] + "...\n"
 
         # Character spotlight
+        if character_var.get() == 1:
+
+            character_name, species, status = get_random_character()
+
+            result += "\n----- Character Spotlight -----\n"
+            result += f"Name: {character_name}\n"
+            result += f"Species: {species}\n"
+            result += f"Status: {status}\n"
+
+        result += f"\nFavorite Genre: {genre_var.get()}"
+
+        result_box.delete("1.0", tk.END)
+        result_box.insert(tk.END, result)
+
+    except Exception:
+        result_box.delete("1.0", tk.END)
+        result_box.insert(tk.END, "Error accessing API data.")
+
+
 # ---------------- GUI ---------------- #
 # Title
 # Main Frame

@@ -22,6 +22,23 @@ def get_jikan_info(anime_name):
     return title, episodes, score
 
 
+def get_kitsu_info(anime_name):
+
+    url = f"https://kitsu.io/api/edge/anime?filter[text]={anime_name}"
+
+    data = requests.get(url, timeout=10).json()
+
+    if len(data["data"]) == 0:
+        return None
+
+    anime = data["data"][0]["attributes"]
+
+    synopsis = anime["synopsis"]
+    rating = anime["averageRating"]
+
+    return synopsis, rating
+
+
 # ---------------- MAIN SEARCH FUNCTION ---------------- #
         # Detailed report
         # Character spotlight

@@ -227,5 +227,20 @@ search_button.grid(
 )
 
 # Output Title
+tk.Label(
+    root,
+    text="Results",
+    font=("Arial", 12, "bold")
+).pack()
+
 # Text Widget
+result_box = tk.Text(
+    root,
+    width=80,
+    height=20,
+    wrap="word"
+)
+
+result_box.pack(padx=10, pady=10)
+
 # Run Program

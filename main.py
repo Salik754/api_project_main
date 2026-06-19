@@ -118,7 +118,20 @@ def search_anime():
 
 
 # ---------------- GUI ---------------- #
+
+root = tk.Tk()
+root.title("Anime Discovery Hub")
+root.geometry("750x650")
+
 # Title
+title_label = tk.Label(
+    root,
+    text="Anime Discovery Hub",
+    font=("Arial", 18, "bold")
+)
+
+title_label.pack(pady=10)
+
 # Main Frame
 # Anime Entry
 # Report Type

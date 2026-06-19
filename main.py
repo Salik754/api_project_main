@@ -39,6 +39,21 @@ def get_kitsu_info(anime_name):
     return synopsis, rating
 
 
+def get_random_character():
+
+    random_id = random.randint(1, 826)
+
+    url = f"https://rickandmortyapi.com/api/character/{random_id}"
+
+    data = requests.get(url, timeout=10).json()
+
+    name = data["name"]
+    species = data["species"]
+    status = data["status"]
+
+    return name, species, status
+
+
 # ---------------- MAIN SEARCH FUNCTION ---------------- #
         # Detailed report
         # Character spotlight

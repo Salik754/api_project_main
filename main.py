@@ -244,3 +244,4 @@ result_box = tk.Text(
 result_box.pack(padx=10, pady=10)
 
 # Run Program
+root.mainloop()

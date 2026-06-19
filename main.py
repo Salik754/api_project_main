@@ -192,7 +192,40 @@ tk.Checkbutton(
 ).grid(row=2, column=1, sticky="w")
 
 # Option Menu
+tk.Label(frame, text="Favorite Genre:").grid(
+    row=3,
+    column=0,
+    sticky="w"
+)
+
+genre_var = tk.StringVar(value="Action")
+
+tk.OptionMenu(
+    frame,
+    genre_var,
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sports",
+    "Sci-Fi",
+    "Comedy"
+).grid(row=3, column=1)
+
 # Search Button
+search_button = tk.Button(
+    frame,
+    text="Search Anime",
+    command=search_anime,
+    width=20
+)
+
+search_button.grid(
+    row=4,
+    column=0,
+    columnspan=2,
+    pady=10
+)
+
 # Output Title
 # Text Widget
 # Run Program

@@ -55,6 +55,33 @@ def get_random_character():
 
 
 # ---------------- MAIN SEARCH FUNCTION ---------------- #
+
+def search_anime():
+
+    anime_name = entry_anime.get().strip()
+
+    if anime_name == "":
+        result_box.delete("1.0", tk.END)
+        result_box.insert(tk.END, "Please enter an anime name.")
+        return
+
+    try:
+
+        result = "===== ANIME DISCOVERY HUB =====\n\n"
+
+        jikan_info = get_jikan_info(anime_name)
+
+        if jikan_info is None:
+            result_box.delete("1.0", tk.END)
+            result_box.insert(tk.END, "Anime not found.")
+            return
+
+        title, episodes, score = jikan_info
+
+        result += f"Title: {title}\n"
+        result += f"Episodes: {episodes}\n"
+        result += f"Score: {score}\n"
+
         # Detailed report
         # Character spotlight
 # ---------------- GUI ---------------- #

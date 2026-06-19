@@ -152,7 +152,45 @@ entry_anime.grid(
 )
 
 # Report Type
+tk.Label(frame, text="Report Type:").grid(
+    row=1,
+    column=0,
+    sticky="w"
+)
+
+report_var = tk.StringVar(value="Basic")
+
+tk.Radiobutton(
+    frame,
+    text="Basic",
+    variable=report_var,
+    value="Basic"
+).grid(row=1, column=1, sticky="w")
+
+tk.Radiobutton(
+    frame,
+    text="Detailed",
+    variable=report_var,
+    value="Detailed"
+).grid(row=1, column=2, sticky="w")
+
 # Checkbuttons
+synopsis_var = tk.IntVar()
+
+tk.Checkbutton(
+    frame,
+    text="Show Synopsis",
+    variable=synopsis_var
+).grid(row=2, column=0, sticky="w")
+
+character_var = tk.IntVar()
+
+tk.Checkbutton(
+    frame,
+    text="Show Character Spotlight",
+    variable=character_var
+).grid(row=2, column=1, sticky="w")
+
 # Option Menu
 # Search Button
 # Output Title

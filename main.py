@@ -1,3 +1,7 @@
+import tkinter as tk
+import requests
+import random
+
 # ---------------- API FUNCTIONS ---------------- #
 # ---------------- MAIN SEARCH FUNCTION ---------------- #
         # Detailed report

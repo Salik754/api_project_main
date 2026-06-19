@@ -133,7 +133,24 @@ title_label = tk.Label(
 title_label.pack(pady=10)
 
 # Main Frame
+frame = tk.Frame(root)
+frame.pack(padx=10, pady=10)
+
 # Anime Entry
+tk.Label(frame, text="Anime Name:").grid(
+    row=0,
+    column=0,
+    sticky="w"
+)
+
+entry_anime = tk.Entry(frame, width=30)
+entry_anime.grid(
+    row=0,
+    column=1,
+    padx=5,
+    pady=5
+)
+
 # Report Type
 # Checkbuttons
 # Option Menu

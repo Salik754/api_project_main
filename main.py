@@ -83,6 +83,20 @@ def search_anime():
         result += f"Score: {score}\n"
 
         # Detailed report
+        if report_var.get() == "Detailed":
+
+            kitsu_info = get_kitsu_info(anime_name)
+
+            if kitsu_info:
+
+                synopsis, rating = kitsu_info
+
+                result += f"\nAverage Rating: {rating}\n"
+
+                if synopsis_var.get() == 1:
+                    result += "\nSynopsis:\n"
+                    result += synopsis[:400] + "...\n"
+
         # Character spotlight
 # ---------------- GUI ---------------- #
 # Title
